@@ -2,8 +2,12 @@ package org.example;
 
 public class App {
     public static void main(String[] args) {
-      System.out.println("This is where you will put the driver program! It will run the source code that you write for the lab.");
-      System.out.println("Create separate files when writing your source code. Don't put all of your source code in this file!");
-      System.out.println("You can delete these println statements and replace them with your driver program.");
+        Node<Squirrel> root = new Node<>(new Squirrel("Cheeks"));
+        root.set_left(new Node<>(new Squirrel("Squeaks")));
+        root.set_right(new Node<>(new Squirrel("Mr. Fluffy Butt")));
+
+        System.out.println("Root: " + root.getData().getName());
+        System.out.println("Left: " + root.left().getData().getName());
+        System.out.println("Right: " + root.right().getData().getName());
     }
 }
